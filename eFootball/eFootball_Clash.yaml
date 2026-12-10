@@ -1,9 +1,32 @@
-# eFootball (iOS, international / jp.konami.pesam) - Clash/Stash/mihomo classical rule-provider
-# Updated: 2026-12-10
+# eFootball (iOS, international / jp.konami.pesam) - Clash rule-provider (classical)
+# Updated: 2026-12-11
 payload:
   - DOMAIN-SUFFIX,konami.net
   - DOMAIN-SUFFIX,konami.com
   - DOMAIN-SUFFIX,konami.co.jp
-  - DOMAIN,www.applilink.jp
+  - DOMAIN-SUFFIX,konami.org
+  - DOMAIN-SUFFIX,konamionline.com
+  - DOMAIN-SUFFIX,konamicrossmedia.com
+  - DOMAIN-SUFFIX,konamiopen.jp
+  - DOMAIN-SUFFIX,konamistyle.jp
+  - DOMAIN-SUFFIX,konamisportsclub.jp
+  - DOMAIN-SUFFIX,konamigaming.com
+  - DOMAIN-SUFFIX,konamigaming.net
+  - DOMAIN-SUFFIX,konamigaming.online
+  - DOMAIN-SUFFIX,konami-igaming.online
+  - DOMAIN-SUFFIX,573.jp
+  - DOMAIN-SUFFIX,kiwi.jp
+  - DOMAIN-SUFFIX,kgisystems.com
+  - DOMAIN-SUFFIX,resella.jp
+  - DOMAIN-SUFFIX,resellablue.com
+  - DOMAIN-SUFFIX,yugioh-card.com
+  - DOMAIN-SUFFIX,applilink.jp
   - DOMAIN,d1ln4m3c7n87ju.cloudfront.net
   - DST-PORT,5521
+  - DST-PORT,5730
+  - DST-PORT,5731
+  - DST-PORT,5739
+  - DST-PORT,10000
+  - DST-PORT,30000
+  - DST-PORT,50000
+  - DOMAIN-KEYWORD,konami
