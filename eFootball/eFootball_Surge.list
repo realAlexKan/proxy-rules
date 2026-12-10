@@ -1,0 +1,10 @@
+# eFootball (iOS, international / jp.konami.pesam) - Surge RULE-SET
+# Updated: 2026-12-10
+# Sources: dugong-lewat/rule game.yaml (eFootball section), v2fly geosite:konami via ImpXada/Geosite2Surge
+# Note: Surge uses DEST-PORT (not DST-PORT).
+DOMAIN-SUFFIX,konami.net
+DOMAIN-SUFFIX,konami.com
+DOMAIN-SUFFIX,konami.co.jp
+DOMAIN,www.applilink.jp
+DOMAIN,d1ln4m3c7n87ju.cloudfront.net
+DEST-PORT,5521

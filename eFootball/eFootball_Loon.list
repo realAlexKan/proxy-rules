@@ -1,0 +1,9 @@
+# eFootball (iOS, international / jp.konami.pesam) - Loon remote rule
+# Updated: 2026-12-10
+# Sources: dugong-lewat/rule game.yaml (eFootball section), v2fly geosite:konami via ImpXada/Geosite2Surge
+DOMAIN-SUFFIX,konami.net
+DOMAIN-SUFFIX,konami.com
+DOMAIN-SUFFIX,konami.co.jp
+DOMAIN,www.applilink.jp
+DOMAIN,d1ln4m3c7n87ju.cloudfront.net
+DST-PORT,5521
