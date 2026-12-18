@@ -1,0 +1,13 @@
+# Ultra Mobile (iOS App 登录 + Wi-Fi Calling) - Surge RULE-SET
+# Updated: 2026-12-18
+# 用途: Ultra Mobile App/账户登录走美国节点; Wi-Fi Calling 走美国节点(需 UDP 转发)
+# App/账户域名: my.ultramobile.com(登录/账户), w3b-api.ultramobile.com(API),
+#               www.ultramobile.com(官网), ultra.me(短链/激活跳转)
+DOMAIN-SUFFIX,ultramobile.com
+DOMAIN-SUFFIX,ultra.me
+# Wi-Fi Calling (T-Mobile ePDG)
+DOMAIN,epdg.epc.mnc260.mcc310.pub.3gppnetwork.org
+DOMAIN,ss.epdg.epc.mnc260.mcc310.pub.3gppnetwork.org
+DOMAIN,depdg.epc.mnc260.mcc310.pub.3gppnetwork.org
+DOMAIN,ss.epdg.epc.geo.mnc260.mcc310.pub.3gppnetwork.org
+IP-CIDR,208.54.0.0/16,no-resolve
